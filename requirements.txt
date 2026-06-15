@@ -1,0 +1,10 @@
+streamlit
+PyPDF2
+python-docx
+langchain
+langchain-openai
+langchain-text-splitters
+langchain-community
+faiss-cpu
+python-dotenv
+openai
